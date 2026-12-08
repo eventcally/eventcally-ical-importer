@@ -1,3 +1,7 @@
+# Version-update PRs are switched off: every ecosystem has open-pull-requests-limit: 0.
+# The configuration below stays in place so they can be switched on again by removing it.
+# Security-update PRs are switched off in the repository settings.
+#
 # Version updates. Several versions are pinned in lockstep in places Dependabot cannot
 # update (setup-node `node-version`, setup-uv `version`, the uv `COPY --from` tag,
 # .pre-commit-config.yaml); those are bumped by hand.
@@ -14,6 +18,7 @@ updates:
       interval: monthly
       time: "06:00"
       timezone: Europe/Berlin
+    open-pull-requests-limit: 0  # no PRs, see header
     cooldown:
       default-days: 7
     labels: [dependencies, github-actions]
@@ -31,6 +36,7 @@ updates:
       interval: monthly
       time: "06:00"
       timezone: Europe/Berlin
+    open-pull-requests-limit: 0  # no PRs, see header
     cooldown:
       default-days: 7
       exclude: ["node"]          # Node patch images are security releases
@@ -56,6 +62,7 @@ updates:
       interval: monthly
       time: "06:00"
       timezone: Europe/Berlin
+    open-pull-requests-limit: 0  # no PRs, see header
     cooldown:
       default-days: 7
     labels: [dependencies, docker]
@@ -76,6 +83,7 @@ updates:
       interval: monthly
       time: "06:00"
       timezone: Europe/Berlin
+    open-pull-requests-limit: 0  # no PRs, see header
     cooldown:
       default-days: 7
     labels: [dependencies, python]
@@ -109,9 +117,9 @@ updates:
       interval: monthly
       time: "06:00"
       timezone: Europe/Berlin
+    open-pull-requests-limit: 0  # no PRs, see header
     cooldown:
       default-days: 7
-    open-pull-requests-limit: 10
     labels: [dependencies, javascript]
     ignore:
       # Major updates are bumped by hand (security updates still come).
